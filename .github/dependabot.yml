@@ -4,7 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: cron
-      cronjob: "0 20 * * 0"
+      cronjob: "0 0 2 */3 *"
       timezone: Etc/UTC
   - package-ecosystem: npm
     directories:
@@ -22,7 +22,7 @@ updates:
       - dependency-type: all
     schedule:
       interval: cron
-      cronjob: "0 20 * * 0"
+      cronjob: "20 0 2 */3 *"
       timezone: Etc/UTC
     open-pull-requests-limit: 10
   - package-ecosystem: cargo
@@ -39,6 +39,6 @@ updates:
       - dependency-type: all
     schedule:
       interval: cron
-      cronjob: "0 20 * * 0"
+      cronjob: "40 0 2 */3 *"
       timezone: Etc/UTC
     open-pull-requests-limit: 10

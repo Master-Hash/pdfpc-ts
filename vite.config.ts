@@ -1,7 +1,7 @@
+import solid from "@solidjs/vite-plugin";
 import tailwindcss from "@tailwindcss/vite";
-import devtools from "solid-devtools/vite";
 import { defineConfig } from "vite";
-import solid from "vite-plugin-solid";
+// import devtools from "solid-devtools/vite";
 // import { standardCssModules } from 'vite-plugin-standard-css-modules';
 
 const isBuild =
@@ -10,11 +10,11 @@ const isBuild =
 export default defineConfig({
   base: "./",
   plugins: [
-    !isBuild &&
-      devtools({
-        /* features options - all disabled by default */
-        autoname: true, // e.g. enable autoname
-      }),
+    // !isBuild &&
+    //   devtools({
+    //     /* features options - all disabled by default */
+    //     autoname: true, // e.g. enable autoname
+    //   }),
     solid({
       dev: true,
     }),

@@ -1,6 +1,7 @@
 packages:
   - compute-js
 allowBuilds:
+  '@fastly/js-compute': false
   esbuild: false
   sharp: false
   workerd: false

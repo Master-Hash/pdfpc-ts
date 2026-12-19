@@ -40,7 +40,7 @@ jobs:
           version: "134.a"
           subPath: "binaryen-version_134.a/bin"
 
-      - uses: taiki-e/install-action@v2.87.4
+      - uses: taiki-e/install-action@v2.91.2
         with:
           tool: wasm-bindgen
       - run: |
